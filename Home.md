@@ -1,0 +1,3 @@
+Welcome to the m22-p1-mortmons wiki!
+
+We have settled on creating a nutrition website. On our website, after creating an account, you will be prompted with a questionnaire; you will be asked information about yourself (height, weight, age, etc). After you have done that, you will be able to then set goals like your desired weight, whether that means you are going to gain or lose pounds. On top of that, you will be able to create an eating routine: a complete layout of what you are going to eat, each hour of each day. You will also be able to look at the nutrition information of each food using our food search API.
