@@ -35,7 +35,7 @@ Step 2: Import Project from GitHub
 cd dev
 git clone (repository link)
 Repository Link is gotten from GitHub Main Page > Code > HTTPS > Copy to clipboard
-Example: git clone https://github.com/Archkitten/m22p1-weenies.git
+Example: git clone https://github.com/yeonjoonhong/m22-p1-mortmons
 
 Step 3: Maven Build
 cd (repository name)
