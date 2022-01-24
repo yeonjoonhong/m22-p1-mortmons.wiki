@@ -137,7 +137,7 @@ true
 - This is due to the use of Not(!) that essentially reverses the boolean output of what is in the parentheses
 # Truth Tables
 ```
-
+![Truth Tables](http://ntci.on.ca/compsci/java/ch3/106.JPG)
 ```
 -
 # Comparing Numbers
