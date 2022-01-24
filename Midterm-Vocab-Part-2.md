@@ -6,7 +6,7 @@ for (double element: values)
    }
 '''
 
--decrementing until value is reached that discontinues loop
+- decrementing until value is reached that discontinues loop
 
 
 while loop versus do while loop
@@ -22,10 +22,44 @@ do {
 
 
 nested loops
+'''
+for (int i = 0; i < 3: i+++) {
+       for (int j = 0; j < 2; j+++)
+       system.out.println(i + " " + j):
+
+       system.out.println();
+}
+
+- two different loops for two different conditions, each loop will repeat until increment/decrement and then finish with end statement then continue
+
+
 
 Big O notation (Hash map, Binary Search, Single loop, Nested Loop)
+- in terms of time, describes the upper bound it takes a function to execute. Referred to as worst-case scenario since it is the greatest value of time
+
 
 Creating a Class, describe Naming Conventions
+
+class Teacher {
+    int id;
+    String name;
+    String address;
+    String phone;
+    Teacher(int id, String name, String address, String phone)   (
+        this.id = id;
+        this.name = name;
+        this.address = address;
+        this.phone = phone;
+    )
+)
+
+class Student extends Teacher(
+    Student() ( 
+       super(01, "Ahmad", "Kabul", "07830482");
+    )
+)
+
+
 
 Constructor, describe why there is no return
 
