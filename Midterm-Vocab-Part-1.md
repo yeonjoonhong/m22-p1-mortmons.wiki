@@ -116,12 +116,26 @@ public class Test1
 - Here is an example of a compound boolean expression using And(&&)
 - Both cleanedRoom and didHomework must be true to get the "You can go out" message
 - There is also the Or(||) and Not(!) equivalents to And(&&)
-# Truth Tables
-```
-
-```
--
 # De Morgan's Law
+```
+public class Test1
+{
+   public static void main(String[] args)
+   {
+     int x = 4;
+     int y = 3;
+     System.out.println(!(x < 3 && y > 2));
+   }
+}
+```
+**Output**
+```
+true
+```
+- De Morgan's Law is an extension of compound boolean expressions, allowing the use of various formulas and combinations
+- In this example we see that if x is less than 3 and y greater than 2 then the output will be false 
+- This is due to the use of Not(!) that essentially reverses the boolean output of what is in the parentheses
+# Truth Tables
 ```
 
 ```
