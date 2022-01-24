@@ -11,24 +11,25 @@ for (double element: values)
 
 while loop versus do while loop
 
-'''
+```
 int counter = 0;
 do { 
      system.out.println("I will print");
    } while (counter > 0);
-'''
+```
 
 - if conditiion is not true, will go on, if condition is true will repeat until condition is not true
 
 
 nested loops
-'''
+```
 for (int i = 0; i < 3: i+++) {
        for (int j = 0; j < 2; j+++)
        system.out.println(i + " " + j):
 
        system.out.println();
 }
+```
 
 - two different loops for two different conditions, each loop will repeat until increment/decrement and then finish with end statement then continue
 
