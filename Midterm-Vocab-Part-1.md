@@ -36,7 +36,21 @@ public class Program {
 - Can use different methods like Math.random or simply int, though getting different results 
 # Wrapper Classes, why wrap int, double
 ```
+public class Test { 
 
+   public static void main(String args[]) {
+      int x = Integer.parseInt("9");
+      double c = Double.parseDouble("5");
+
+      System.out.println(x);
+      System.out.println(c);
+   }
+}
+```
+**Output**
+```
+9
+5.0
 ```
 - wrapper classes let us use primitive data types as objects 
 - this specific example shows the usage of wrapper class Integer with parseInt() Method that lets us change string to integer  
