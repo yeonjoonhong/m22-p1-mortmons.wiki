@@ -124,8 +124,7 @@ public class Test1
 ```
 public class Test1
 {
-   public static void main(String[] args)
-   {
+   public static void main(String[] args) {
      int x = 4;
      int y = 3;
      System.out.println(!(x < 3 && y > 2));
@@ -159,8 +158,8 @@ public class Main {
 ```
 ```
 class Teststringcomparison1{
- public static void main(String args[]){
- 
+ public static void main(String args[]) {
+  
    String s1 = "Hello";
    String s2 = "Hello";
    String s3 = new String("Hello");
