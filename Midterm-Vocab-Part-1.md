@@ -16,12 +16,12 @@ public class Program {
         double test1 = 1.234;
         double test2 = -1.567;
         
-        //Math.round may go towards negative or positive infinity.
+        // Math.round may go towards negative or positive infinity.
         System.out.println(Math.round(test1));
         System.out.println(Math.round(test2));
         
-        //Casting to int will remove the fractional part.
-        //This truncates the number.
+        // Casting to int will remove the fractional part.
+        // This truncates the number.
         System.out.println((int) test1);
         System.out.println((int) test2);
 ```
@@ -62,9 +62,36 @@ System.out.println("Your new sequence is " + gradShow);
 - this is an example from FRQ2 where we used '+' to add 'private String gradShow' to a string 
 # Math class, specifically Random usage
 ```
-
+public class Random {
+  
+    // driver code
+    public static void main(String args[]) {
+        // define the range
+        int max = 10;
+        int min = 1;
+        int range = max - min + 1;
+  
+        // generate random numbers within 1 to 10
+        for (int i = 0; i < 10; i++) {
+            int rand = (int)(Math.random() * range) + min;
+  
+            // Output is different everytime this code is executed
+            System.out.println(rand);
+        }
+    }
+}
 ```
--
+**Output**
+```
+3
+5
+10
+4
+8
+6
+```
+- The Math.random() method returns a random number between 0.0 and 1.0 
+- This code works by using the method in a form loop that returns a different number between the set range every run
 # Compound Boolean Expression
 ```
 
