@@ -150,7 +150,29 @@ public class Static_Block {
 ```
  
 
-- values that aren't going to change within a class, for instance-- the same company for a bunch of people. The name of the company is a static variable for everyone.  
+- values that aren't going to change within a class, for instance-- the same company for a bunch of people. The name of the company is a static variable for everyone. Data I don't need to duplicate across and can instead leave as fixed. 
 
 
 ### Static methods, Class methods
+```
+class Shape {
+    
+   static count = 0
+
+   constructor(sides) {
+    thils.sides = sides; 
+    Shape.count += 1;
+   }
+ 
+   static numShapes() {
+    return Shape.count;
+   }
+ }
+
+  let triangle = new Shape(3);
+  let square = new Shape(4); 
+  console.log(Shape.numShapes());
+```
+
+
+ - utility functions that are simplistic and not dynamic. Common to create/clone objects. 
