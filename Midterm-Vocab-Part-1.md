@@ -116,6 +116,10 @@ public class Test1
 - Here is an example of a compound boolean expression using And(&&)
 - Both cleanedRoom and didHomework must be true to get the "You can go out" message
 - There is also the Or(||) and Not(!) equivalents to And(&&)
+# Truth Tables
+![](https://github.com/yeonjoonhong/m22-p1-mortmons/blob/main/src/main/resources/static/images/truthtable.jpg)
+- This is a truth table that gives different scenarios with A and B as the boolean variables 
+- This is just a way of visualizing compound boolean expressions in a neat way 
 # De Morgan's Law
 ```
 public class Test1
@@ -135,9 +139,6 @@ true
 - De Morgan's Law is an extension of compound boolean expressions, allowing the use of various combinations
 - In this example we see that if x is less than 3 and y greater than 2 then the output will be false 
 - This is due to the use of Not(!) that essentially reverses the boolean output of what is in the parentheses
-# Truth Tables
-![](https://github.com/yeonjoonhong/m22-p1-mortmons/blob/main/src/main/resources/static/images/truthtable.jpg)
--
 # Comparing Numbers
 ```
 
