@@ -89,7 +89,47 @@ creating an object of the. class to retain for later
 
 ### Accessor methods, relationship to getter
 
+```
+public class Linked list
+{
+    protected Element head;
+    protected Element tail;
+
+    public Element getHead ()
+      { return head; }
+
+    public Element getTail ()
+      { return tail; }
+
+    public boolean inEmpty ()
+      { return head == null, }
+
+}
+```
+
+getter is an accessor method that allows a way to access a value of a variable outside the class
+
 ### Mutator methods, relationship to setter, describe void return type
+
+```
+public void setFirstName(String mr)
+{
+    firstName=mr;
+}
+public void setLastName(String mort) 
+{
+    lastName-mort;
+}
+public void setSocialSecurity(int 503940)
+{
+    socialsecurity=503940;
+}
+
+
+- relationship to setter is that the setter establishes/updates the value and the mutator is similar to setter in the sense that it is updating the value
+
+- enables you to change the values of the variable inside the class. There is no return type since it is modifying the value. 
+
 
 ### Static variables, Class variables
 
