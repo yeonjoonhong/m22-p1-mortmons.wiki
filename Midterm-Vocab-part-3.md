@@ -34,6 +34,18 @@ public class MyClass {
 ```
 
 - Inheritance, extends
+
+```
+class Super {
+   .....
+   .....
+}
+class Sub extends Super {
+   .....
+   .....
+}
+```
+
 - Subclass constructor, super Keyword
 - Overloading a method, same name different parameters
 - Overriding a method, same signature of a method
