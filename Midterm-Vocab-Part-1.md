@@ -16,23 +16,17 @@ public class Program {
         double test1 = 1.234;
         double test2 = -1.567;
         
-        // ... Math.floor will always go towards negative infinity.
-        System.out.println(Math.floor(test1));
-        System.out.println(Math.floor(test2));
-        
-        // ... Math.round may go towards negative or positive infinity.
+        //Math.round may go towards negative or positive infinity.
         System.out.println(Math.round(test1));
         System.out.println(Math.round(test2));
         
-        // ... Casting to int will remove the fractional part.
-        // This truncates the number.
+        //Casting to int will remove the fractional part.
+        //This truncates the number.
         System.out.println((int) test1);
         System.out.println((int) test2);
 ```
 **Output**
 ```
-1.0
--2.0
 1
 -2
 1
