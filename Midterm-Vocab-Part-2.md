@@ -8,6 +8,7 @@ int counter = 0;
 do { 
      system.out.println("I will print");
    } while (counter > 0);
+'''
 
 
 nested loops
