@@ -131,6 +131,8 @@ public String toString() {
 
 - Late binding of object, referencing superclass object, ie Animal a = new Chicken(); Animal b = new Goat();
 
+An object is late bound when it is assigned to a variable declared to be of type Object.
+Objects of this type can hold references to any object, but lack many of the advantages of early-bound objects
 
 - Polymorphism: any of overloading, overriding, late binding
 
