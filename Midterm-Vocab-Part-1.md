@@ -100,21 +100,21 @@ public class Test1
 {
    public static void main(String args[])
    {
-     boolean cleanedRoom = true;
-     boolean didHomework = false;
-     if (cleanedRoom && didHomework)
+     boolean madeBed = true;
+     boolean didChores = false;
+     if (madeBed && didChores)
      {
-         System.out.println("You can go out");
+         System.out.println("You can leave");
      }
      else
      {
-         System.out.println("No, you can't go out");
+         System.out.println("You cannot leave");
      }
    }
 }
 ```
 - Here is an example of a compound boolean expression using And(&&)
-- Both cleanedRoom and didHomework must be true to get the "You can go out" message
+- Both madeBed and didChores must be true to get the "You can go out" message
 - There is also the Or(||) and Not(!) equivalents to And(&&)
 # Truth Tables
 ![](https://github.com/yeonjoonhong/m22-p1-mortmons/blob/main/src/main/resources/static/images/truthtable.jpg)
