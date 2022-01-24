@@ -1,4 +1,4 @@
-for loop, enhanced for loop
+### for loop, enhanced for loop
 ```
 for (double element: values)
    {
@@ -9,7 +9,7 @@ for (double element: values)
 - decrementing until value is reached that discontinues loop
 
 
-while loop versus do while loop
+### while loop versus do while loop
 
 ```
 int counter = 0;
@@ -21,7 +21,7 @@ do {
 - if conditiion is not true, will go on, if condition is true will repeat until condition is not true
 
 
-nested loops
+### nested loops
 ```
 for (int i = 0; i < 3: i+++) {
        for (int j = 0; j < 2; j+++)
@@ -35,11 +35,11 @@ for (int i = 0; i < 3: i+++) {
 
 
 
-Big O notation (Hash map, Binary Search, Single loop, Nested Loop)
+### Big O notation (Hash map, Binary Search, Single loop, Nested Loop)
 - in terms of time, describes the upper bound it takes a function to execute. Referred to as worst-case scenario since it is the greatest value of time
 
 
-Creating a Class, describe Naming Conventions
+### Creating a Class, describe Naming Conventions
 ```
 class Teacher {
     int id;
@@ -65,16 +65,16 @@ class Student extends Teacher(
 
 
 
-Constructor, describe why there is no return
+### Constructor, describe why there is no return
 
 
 - because it is not called directly by code. Instead by memory allocaton. 
 
 
-Accessor methods, relationship to getter
+### Accessor methods, relationship to getter
 
-Mutator methods, relationship to setter, describe void return type
+### Mutator methods, relationship to setter, describe void return type
 
-Static variables, Class variables
+### Static variables, Class variables
 
-Static methods, Class methods
+### Static methods, Class methods
