@@ -67,6 +67,21 @@ class Student extends Teacher(
 
 ### Constructor, describe why there is no return
 
+```
+public class MyClass {
+   // Constructor
+    MyClass() {
+       System.out.prinln("Beginnersbook.com"
+   }
+
+   public static void main (string args[]){
+      MyClass obj = new MyClass ();
+  ...
+    )
+)
+```
+
+
 
 - because it is not called directly by code. Instead by memory allocaton. 
 
