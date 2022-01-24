@@ -133,3 +133,29 @@ public String toString() {
 
 
 - Polymorphism: any of overloading, overriding, late binding
+
+```
+import java.util.ArrayList;
+import java.util.List;
+
+abstract class Pet{
+    public abstract void makeSound();
+}
+
+class Cat extends Pet{
+
+    @Override
+    public void makeSound() {
+        System.out.println("Meow");
+    }  
+}
+
+class Dog extends Pet{
+
+    @Override
+    public void makeSound() {
+        System.out.println("Woof");
+    }
+ 
+}
+```
