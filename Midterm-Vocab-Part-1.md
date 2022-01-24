@@ -160,14 +160,14 @@ public class Main {
 class Teststringcomparison1{
  public static void main(String args[]) {
   
-   String s1 = "Hello";
-   String s2 = "Hello";
-   String s3 = new String("Hello");
-   String s4 = "Bye";
+   String str1 = "Hello";
+   String str2 = "Hello";
+   String str3 = new String("Hello");
+   String str4 = "Bye";
 
-   System.out.println(s1.equals(s2));// true
-   System.out.println(s1.equals(s3));// true
-   System.out.println(s1.equals(s4));// false
+   System.out.println(str1.equals(str2));// true
+   System.out.println(str1.equals(str3));// true
+   System.out.println(str1.equals(str4));// false
    }
 }
 ```
