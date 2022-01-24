@@ -91,7 +91,7 @@ public class Random {
 6
 ```
 - The Math.random() method returns a random number between 0.0 and 1.0 
-- This code works by using the method in a form loop that returns a different number between the set range every run
+- This code works by using the method in a for loop that returns a different number between the set range every run
 # Compound Boolean Expression
 ```
 
