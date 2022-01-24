@@ -24,6 +24,8 @@ public class Program {
         // This truncates the number.
         System.out.println((int) test1);
         System.out.println((int) test2);
+   }
+}
 ```
 **Output**
 ```
@@ -94,9 +96,26 @@ public class Random {
 - This code works by using the method in a for loop that returns a different number between the set range every run
 # Compound Boolean Expression
 ```
-
+public class Test1
+{
+   public static void main(String[] args)
+   {
+     boolean cleanedRoom = true;
+     boolean didHomework = false;
+     if (cleanedRoom && didHomework)
+     {
+         System.out.println("You can go out");
+     }
+     else
+     {
+         System.out.println("No, you can't go out");
+     }
+   }
+}
 ```
--
+- Here is an example of a compound boolean expression using And(&&)
+- Both cleanedRoom and didHomework must be true to get the "You can go out" message
+- There is also the Or(||) and Not(!) equivalents to And(&&)
 # Truth Tables
 ```
 
