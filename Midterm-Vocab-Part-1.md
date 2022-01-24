@@ -38,7 +38,8 @@ public class Program {
 ```
 
 ```
--
+- wrapper classes let us use primitive data types as objects 
+- this specific example shows the usage of wrapper class Integer and parseInt() Method that lets us change a string to integer  
 # Concatenation, rules on mixed type Concatenation
 ```
 
