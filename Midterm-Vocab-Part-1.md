@@ -12,7 +12,7 @@ return (total - min - max) / (double) (itemsSold.length - 2);
 import java.lang.Math;
 
 public class Program {
-    public static void main(String[] args) {
+    public static void main(String args[]) {
         double test1 = 1.234;
         double test2 = -1.567;
         
@@ -98,7 +98,7 @@ public class Random {
 ```
 public class Test1
 {
-   public static void main(String[] args)
+   public static void main(String args[])
    {
      boolean cleanedRoom = true;
      boolean didHomework = false;
@@ -124,7 +124,7 @@ public class Test1
 ```
 public class Test1
 {
-   public static void main(String[] args) {
+   public static void main(String args[]) {
      int x = 4;
      int y = 3;
      System.out.println(!(x < 3 && y > 2));
@@ -141,7 +141,7 @@ true
 # Comparing Numbers, Strings, and Objects
 ```
 public class Main {
-  public static void main(String[] args) {
+  public static void main(String args[]) {
         System.out.println(getPlayer2Move(4));
     }
   public static int getPlayer2Move(int round) {
