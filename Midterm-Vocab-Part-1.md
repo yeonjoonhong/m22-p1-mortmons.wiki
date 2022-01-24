@@ -125,9 +125,9 @@ public class Test1
 public class Test1
 {
    public static void main(String args[]) {
-     int x = 4;
+     int x = 7;
      int y = 3;
-     System.out.println(!(x < 3 && y > 2));
+     System.out.println(!(x < 6 && y > 0));
    }
 }
 ```
