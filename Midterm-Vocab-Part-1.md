@@ -32,7 +32,8 @@ public class Program {
 1
 -1
 ```
--
+- This is an example of casting being used to change the primitive type of double to int
+- Can use different methods like Math.random or simply int, though getting different results 
 # Wrapper Classes, why wrap int, double
 ```
 
