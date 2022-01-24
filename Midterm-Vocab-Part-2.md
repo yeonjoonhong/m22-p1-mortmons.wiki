@@ -75,7 +75,7 @@ public class MyClass {
    }
 
    public static void main (string args[]){
-      MyClass obj = new MyClass ();
+      MyClass obj = new MyClass();
   ...
     )
 )
