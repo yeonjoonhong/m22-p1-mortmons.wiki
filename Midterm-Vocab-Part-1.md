@@ -1,8 +1,9 @@
-Casting, specifically for Division
+# Casting, specifically for Division
 ```
-local
+
 ```
-Casting, specifically for Truncating or Rounding
+- casting is the method of creating a temporary double value 
+# Casting, specifically for Truncating or Rounding
 - Wrapper Classes, why wrap int, double
 - Concatenation, rules on mixed type Concatenation
 - Math class, specifically Random usage
