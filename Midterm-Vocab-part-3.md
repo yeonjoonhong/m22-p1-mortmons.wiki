@@ -64,6 +64,21 @@ public class Subclass extends Superclass {
 ```
 
 - Overloading a method, same name different parameters
+
+```
+public class Area {
+    public double area(double s) {
+        double area = s * s;
+        return area;
+    }
+
+    public double area(double l, double b) {
+        double area = l * b;
+        return area;
+    }
+}
+```
+
 - Overriding a method, same signature of a method
 - Abstract Class, Abstract Method
 - Object superclass methods: toString(), compare(), clone()
