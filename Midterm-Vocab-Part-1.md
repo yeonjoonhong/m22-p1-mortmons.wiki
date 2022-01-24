@@ -132,7 +132,7 @@ public class Test1
 ```
 true
 ```
-- De Morgan's Law is an extension of compound boolean expressions, allowing the use of various formulas and combinations
+- De Morgan's Law is an extension of compound boolean expressions, allowing the use of various combinations
 - In this example we see that if x is less than 3 and y greater than 2 then the output will be false 
 - This is due to the use of Not(!) that essentially reverses the boolean output of what is in the parentheses
 # Truth Tables
