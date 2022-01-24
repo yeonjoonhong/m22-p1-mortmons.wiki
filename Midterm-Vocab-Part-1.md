@@ -1,6 +1,6 @@
 # Casting, specifically for Division
 ```
-return (total - min - max) / (double) (itemsSold.length - 2)
+return (total - min - max) / (double) (itemsSold.length - 2);
 ```
 - casting, more specifically type-casting, is the method of assigning one primitive data type to another
 - this code is from FRQ 6 and it involves using the primitive data type double 
@@ -56,9 +56,10 @@ public class Test {
 - this specific example shows the usage of wrapper class Integer with parseInt() Method that lets us change string to integer  
 # Concatenation, rules on mixed type Concatenation
 ```
-
+System.out.println("Your new sequence is " + gradShow);
 ```
--
+- concatenation allows us to combine strings together to make a longer string 
+- this is an example from FRQ2 where we used '+' to add _private String gradshow_ to a string 
 # Math class, specifically Random usage
 ```
 
