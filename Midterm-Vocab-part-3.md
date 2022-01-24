@@ -1,5 +1,19 @@
 - this Keyword
-![this keyword](file:///Users/ryanmoghaddas/Desktop/Screen%20Shot%202022-01-24%20at%208.23.30%20AM.png)
+public class Main {
+  int x;
+
+  // Constructor with a parameter
+  public Main(int x) {
+    this.x = x;
+  }
+
+  // Call the constructor
+  public static void main(String[] args) {
+    Main myObj = new Main(5);
+    System.out.println("Value of x = " + myObj.x);
+  }
+}
+
 - main method, tester methods
 - Inheritance, extends
 - Subclass constructor, super Keyword
