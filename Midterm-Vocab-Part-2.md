@@ -10,6 +10,8 @@ do {
    } while (counter > 0);
 '''
 
+- if conditiion is not true, will go on, if condition is true will repeat until condition is not true
+
 
 nested loops
 
