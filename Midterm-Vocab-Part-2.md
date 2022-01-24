@@ -59,9 +59,15 @@ class Student extends Teacher(
     )
 )
 
+- the naming conventions should be nouns that hint at the objective of what the code is trying to achieve 
+
 
 
 Constructor, describe why there is no return
+
+
+- because it is not called directly by code. Instead by memory allocaton. 
+
 
 Accessor methods, relationship to getter
 
