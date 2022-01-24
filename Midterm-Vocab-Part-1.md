@@ -59,7 +59,7 @@ public class Test {
 System.out.println("Your new sequence is " + gradShow);
 ```
 - concatenation allows us to combine strings together to make a longer string 
-- this is an example from FRQ2 where we used '+' to add _private String gradshow_ to a string 
+- this is an example from FRQ2 where we used '+' to add 'private String gradShow' to a string 
 # Math class, specifically Random usage
 ```
 
