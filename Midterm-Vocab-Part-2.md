@@ -9,7 +9,7 @@ for (double element: values)
 - decrementing until value is reached that discontinues loop
 
 
-### while loop versus do while loop
+### while loop versus do while loop (change)
 
 ```
 int counter = 0;
@@ -21,7 +21,7 @@ do {
 - if conditiion is not true, will go on, if condition is true will repeat until condition is not true
 
 
-### nested loops
+### nested loops (change)
 ```
 for (int i = 0; i < 3: i+++) {
        for (int j = 0; j < 2; j+++)
