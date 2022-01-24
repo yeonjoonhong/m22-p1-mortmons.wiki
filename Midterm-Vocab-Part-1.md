@@ -138,6 +138,7 @@ true
 # Truth Tables
 ```
 ![TruthTables](https://cdn-media-1.freecodecamp.org/images/GkvYod28GzsLT4FsVkGKXzfIZHp7VBCJLca2)
+![truth](https://cdn-media-1.freecodecamp.org/images/GkvYod28GzsLT4FsVkGKXzfIZHp7VBCJLca2)
 ```
 -
 # Comparing Numbers
