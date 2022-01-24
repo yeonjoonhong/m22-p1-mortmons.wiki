@@ -139,18 +139,40 @@ true
 - De Morgan's Law is an extension of compound boolean expressions, allowing the use of various combinations
 - In this example we see that if x is less than 3 and y greater than 2 then the output will be false 
 - This is due to the use of Not(!) that essentially reverses the boolean output of what is in the parentheses
-# Comparing Numbers
+# Comparing Numbers, Strings, and Objects
 ```
+public class Main {
+  public static void main(String[] args) {
+        System.out.println(getPlayer2Move(4));
+    }
+  public static int getPlayer2Move(int round) {
+    int result = 0;
+    if (round % 3 == 0)
+      result = 3;
+    else if (round % 2 == 0)
+      result = 2;
+    else if (round % 1 == 0)
+      result = 1;
+    return result;
+   }
+}
+```
+```
+class Teststringcomparison1{
+ public static void main(String args[]){
+ 
+   String s1 = "Hello";
+   String s2 = "Hello";
+   String s3 = new String("Hello");
+   String s4 = "Bye";
 
+   System.out.println(s1.equals(s2));// true
+   System.out.println(s1.equals(s3));// true
+   System.out.println(s1.equals(s4));// false
+   }
+}
 ```
--
-# Comparing Strings
-```
-
-```
--
-# Comparing Objects
-```
-
-```
--
+- These are some examples for how we can compare numbers, strings, and objects in java
+- The first script originates from the answer to FRQ4 Part2a, and shows how we compare numbers
+- Depending on what round the user sets, getPlayer2Move checks it using modulus and the == operator 
+- The second script shows how we compare strings and objects using the .equals() method
