@@ -136,9 +136,7 @@ true
 - In this example we see that if x is less than 3 and y greater than 2 then the output will be false 
 - This is due to the use of Not(!) that essentially reverses the boolean output of what is in the parentheses
 # Truth Tables
-```
-![truthtable](src/main/resources/static/images/truthtable.jpg)
-```
+![](https://github.com/yeonjoonhong/m22-p1-mortmons/blob/main/src/main/resources/static/images/truthtable.jpg)
 -
 # Comparing Numbers
 ```
