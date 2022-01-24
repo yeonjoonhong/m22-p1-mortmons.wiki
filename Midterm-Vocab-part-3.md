@@ -19,7 +19,20 @@ public class Program {
    }
 } 
 ```
+
 - main method, tester methods
+
+```
+package myjavacode;
+
+public class MyClass {
+
+    public static void main(String[] args) {
+
+    }
+}
+```
+
 - Inheritance, extends
 - Subclass constructor, super Keyword
 - Overloading a method, same name different parameters
