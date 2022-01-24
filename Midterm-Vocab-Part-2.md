@@ -36,7 +36,30 @@ for (int i = 0; i < 3: i+++) {
 
 
 ### Big O notation (Hash map, Binary Search, Single loop, Nested Loop)
+
+#### Hash Map Example
+
+```
+const smallCollection = [1, 2, 3, 4];
+const gigantCollection = [1, 2, 3, ...., 10000];
+
+function findFirstIndex(n) {
+    const firstIndex = n[0];
+
+    return firstIndex;
+}
+```
+
 - in terms of time, describes the upper bound it takes a function to execute. Referred to as worst-case scenario since it is the greatest value of time
+- how much memory is used by the algorithim
+
+for a hash map, they would use O(1), which implies it takes a constant amount of time to run program
+
+- O(n) implies the rate at time it takes to run a function is linear
+
+
+
+
 
 
 ### Creating a Class, describe Naming Conventions
