@@ -81,7 +81,8 @@ public class MyClass {
 )
 ```
 
-
+our constructor is "MyClass obj = new MyClass();"
+creating an object of the. class to retain for later
 
 - because it is not called directly by code. Instead by memory allocaton. 
 
