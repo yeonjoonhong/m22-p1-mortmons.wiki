@@ -175,3 +175,66 @@ class Teststringcomparison1{
 - The first script originates from the answer to FRQ4 Part2a, and shows how we compare numbers
 - Depending on what round the user sets, getPlayer2Move checks it using modulus and the == operator 
 - The second script shows how we compare strings and objects using the .equals() method
+Web API
+**frontend**
+```
+public class recipeapi {
+    // GET request, no parameters
+    @GetMapping("/recipeapi")
+    public String covid19(Model model) throws IOException, InterruptedException, ParseException {
+        // https://rapidapi.com/spamakashrajtech/api/corona-virus-world-and-india-data/
+        //rapidapi setup:
+        HttpRequest request = HttpRequest.newBuilder()
+                .uri(URI.create("https://edamam-recipe-search.p.rapidapi.com/search?q=chicken"))
+                .header("x-rapidapi-host", "edamam-recipe-search.p.rapidapi.com")
+                .header("x-rapidapi-key", "f128759824mshba003fd35249c3cp186f26jsnf2cc1c16cd0d")
+                .method("GET", HttpRequest.BodyPublishers.noBody())
+                .build();
+        HttpResponse<String> response = HttpClient.newHttpClient().send(request, HttpResponse.BodyHandlers.ofString());
+        System.out.println(response.body());
+
+        //alternative #1: convert response.body() to java hash map
+        var map = new ObjectMapper().readValue(response.body(), HashMap.class);
+
+        //alternative #2: convert response.body() to JSON object
+        Object obj = new JSONParser().parse(response.body());
+        JSONObject jn = (JSONObject) obj;
+
+        //pass stats to view
+        //model.addAttribute("map", map);
+        model.addAttribute("jn", jn);
+        //model.addAttribute("timezone", map.get("timezone")  ); //illustrative of map get
+        //model.addAttribute("timezone", jo.get("timezone"));  //illustrative of jo get
+
+
+        return "recipeapi";
+    }
+}
+```
+**backend**
+```
+<div class="row justify-content-md-center">
+            <h1 style="color: white"><center><strong>Cool Recipe Ideas by Edamam</strong></center></h1>
+        </div>
+
+        <table class="table" style="background-color: pink">
+            <tr>
+                <th>Dish</th>
+                <th>Recipe</th>
+                <th>Calories</th>
+                <th>Weight</th>
+                <th>Image</th>
+            </tr>
+
+            <tr th:each="hits : ${jn.hits}">
+                <td th:text="${hits.recipe.label}"></td>
+                <td th:text="${hits.recipe.shareAs}"></td>
+                <td th:text="${hits.recipe.calories}"></td>
+                <td th:text="${hits.recipe.totalWeight}"></td>
+                <td th:text="${hits.recipe.image}"></td>
+            </tr>
+        </table>
+```
+![](https://github.com/yeonjoonhong/m22-p1-mortmons/blob/main/src/main/resources/static/images/Screenshot%202022-01-24%20083205.png)
+- Passing the data from this food API from RapidAPI to JSON 
+- Can then pass it over to HTML and call it in the table to format it 
