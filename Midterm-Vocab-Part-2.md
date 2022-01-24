@@ -40,7 +40,7 @@ Big O notation (Hash map, Binary Search, Single loop, Nested Loop)
 
 
 Creating a Class, describe Naming Conventions
-
+```
 class Teacher {
     int id;
     String name;
@@ -59,6 +59,7 @@ class Student extends Teacher(
        super(01, "Ahmad", "Kabul", "07830482");
     )
 )
+```
 
 - the naming conventions should be nouns that hint at the objective of what the code is trying to achieve 
 
