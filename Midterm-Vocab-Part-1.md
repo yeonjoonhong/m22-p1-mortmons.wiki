@@ -137,7 +137,7 @@ true
 - This is due to the use of Not(!) that essentially reverses the boolean output of what is in the parentheses
 # Truth Tables
 ```
-![truthtable](src/main/resources/static/images/truthtable.png)
+![truthtable](src/main/resources/static/images/truthtable.jpg)
 ```
 -
 # Comparing Numbers
