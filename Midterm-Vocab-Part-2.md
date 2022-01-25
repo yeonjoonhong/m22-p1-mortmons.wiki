@@ -9,6 +9,21 @@ for (int i = 0; i <= 10; i = i + 2) {
 - decrementing until value is reached that discontinues loop
 
 
+#### Normal loop vs Enhanced for loop
+
+```
+for (int i = 0; i < myArray.length; i++) {
+    System.out.println(myArray[i]);
+}
+```
+
+```
+for (int myValue : myArray) {
+    System.out.println(myValue);
+}
+```
+
+
 ### while loop versus do while loop (change)
 
 
