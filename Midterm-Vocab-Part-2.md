@@ -11,6 +11,19 @@ for (int i = 0; i <= 10; i = i + 2) {
 
 ### while loop versus do while loop (change)
 
+
+####While Loop
+```
+int i = 0;
+while (i < 5) {
+  System.out.println(i);
+  i++;
+}
+```
+
+
+
+####While DO LOOP 
 ```
 int counter = 0;
 do { 
@@ -19,6 +32,7 @@ do {
 ```
 
 - if conditiion is not true, will go on, if condition is true will repeat until condition is not true
+- while do loop will print once then stop, whereas a while loop will not print at all. 
 
 
 ### nested loops (change)
