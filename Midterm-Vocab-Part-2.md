@@ -1,8 +1,8 @@
 ### for loop, enhanced for loop
 ```
-for (double element: values)
-   {
-     sum = sum + element;
+for (int i = 0; i <= 10; i = i + 2) {
+  System.out.println(i);
+}
    }
 ```
 
