@@ -23,6 +23,11 @@ for (int myValue : myArray) {
 }
 ```
 
+- the colon represents the word "in"
+- the enhanced for loop can help print the elements of an array
+
+![](https://1.bp.blogspot.com/-sbcx1gZN5Zs/XPeFw4TNCdI/AAAAAAAAU9A/d37MRLD2RsMX7DyiFc9DglQn27VtAvVZACLcBGAs/w1200-h630-p-k-no-nu/The%2BEnhanced%2Bfor%2Bloop%2Bin%2BJava%2B-%2BHostmann%2Bbook.png)
+
 
 ### while loop versus do while loop (change)
 
@@ -59,6 +64,8 @@ for (int i = 0; i < 3: i+++) {
        system.out.println();
 }
 ```
+
+![](https://runestone.academy/ns/books/published//csawesome/_images/nestedloops.png)
 
 - two different loops for two different conditions, each loop will repeat until increment/decrement and then finish with end statement then continue
 
@@ -113,6 +120,7 @@ class Student extends Teacher(
 )
 ```
 
+![](https://i.ytimg.com/vi/XXXs6MbnFYY/maxresdefault.jpg)
 - the naming conventions should be nouns that hint at the objective of what the code is trying to achieve 
 
 
