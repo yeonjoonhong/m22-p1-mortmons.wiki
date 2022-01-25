@@ -12,7 +12,7 @@ for (int i = 0; i <= 10; i = i + 2) {
 ### while loop versus do while loop (change)
 
 
-####While Loop
+#### While Loop
 ```
 int i = 0;
 while (i < 5) {
@@ -23,7 +23,7 @@ while (i < 5) {
 
 
 
-####While DO LOOP 
+#### While DO LOOP 
 ```
 int counter = 0;
 do { 
