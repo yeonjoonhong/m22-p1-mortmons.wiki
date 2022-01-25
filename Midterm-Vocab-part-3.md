@@ -1,23 +1,20 @@
 - this Keyword
 
 ```
-import java.lang.Math;
+public class Main {
+  int x;
 
-public class Program {
-    public static void main(String[] args) {
-        double test1 = 1.234;
-        double test2 = -1.567;
-        
-        // Math.round may go towards negative or positive infinity.
-        System.out.println(Math.round(test1));
-        System.out.println(Math.round(test2));
-        
-        // Casting to int will remove the fractional part.
-        // This truncates the number.
-        System.out.println((int) test1);
-        System.out.println((int) test2);
-   }
-} 
+  // Constructor with a parameter
+  public Main(int x) {
+    this.x = x;
+  }
+
+  // Call the constructor
+  public static void main(String[] args) {
+    Main myObj = new Main(5);
+    System.out.println("Value of x = " + myObj.x);
+  }
+}
 ```
 
 - main method, tester methods
