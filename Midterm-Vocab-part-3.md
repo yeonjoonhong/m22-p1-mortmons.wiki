@@ -5,8 +5,8 @@ public class Main {
   int x;
 
   // Constructor with a parameter
-  public Main(int x) {
-    this.x = x;
+  public Main(int y) {
+    this.x = y;
   }
 
   // Call the constructor
