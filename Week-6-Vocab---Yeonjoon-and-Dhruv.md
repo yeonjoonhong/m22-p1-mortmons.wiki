@@ -223,7 +223,14 @@ class eFor extends _ePowers {
 <br />
 
 > Object superclass methods: toString(), compare(), clone()
+>- Every class written consists methods of Object
+>- toString() - Returns a string representation of object
+>- compare() - Compares two objects and returns a numerical value.
+>- clone() - Creates and returns a copy of specified object
 
+> Late binding of object, referencing superclass object, ie Animal a = new Chicken(); Animal b = new Goat();: A superclass is used to create objects of different subclasses.
+
+> Polymorphism: any of overloading, overriding, late binding: polymorphism is when multiple subclasses and superclasses are related to each other and thus share attributes/methods.
 
 
 
