@@ -124,6 +124,106 @@ public void setGradShow(String gradShow) {
 
 <br />
 
+> Static variables, Class variables - static is defined and set in the class itself rather than in an instance of the class. We can use this to save memory, save time, and have variables that are consistent across all instances (variables defined in class outside of method) of a particular class. AVailable to all methods
+
+```
+private static String hostName;
+private static String address;
+```
+
+> Static methods, Class methods - methods that are accessible (can be called and uses) throughout a class, can extend beyond a class. They can be called without creating an object of that class
+```
+class Unit5Frq1 {
+    public static String invite(String person, String address, String hostName) {
+        return "Dear " + person + ", please attend my event at " + address + ". See you then, " + hostName + ".";
+    }
+```
+```
+Unit5Frq1.invite("Mr. Mortenson");
+```
+<br />
+
+> Keyword this
+>- the this keyword is used to refer to instance variables (attributes) instead of method variables. Used to refer to current object in a method or constructor to eliminate confusion between an attribute and a parameter.
+```
+public String pwFunction(){
+    return "Your password is " + this.pwGen() + ", and a total of " + this.pwCount() + "passwords have been generated";
+}
+
+```
+
+> Main Method, tester methods
+>- the method that is run first; It is used to call classes and methods within them to test different things or return a value to stdout.
+
+```
+public static void main(String[] args) {
+   
+}
+```
+
+> Inheritance, extends: inheritance is a system of classes (superclass and subclasses) in which the superclass acts as a parent class. The superclass cannot create objects, but it has abstract methods defined in the subclasses.
+
+```
+class Superclass {
+    . . . .
+    . . . .
+}
+
+class Subclass extends Superclass {
+    . . . .
+    . . . .
+}
+```
+
+> Subclass constructor, super Keyword: a Subclass is constructed like so: public class Subclass extends SuperClass. The Super keyword is used to refer to a parent class, which can be extended into Subclasses.
+
+<br />
+
+> Overloading a method, same name different parameters:
+>- Overloading happens when you have two methods with the same name but different signatures (or arguments). In a class we can implement two or more methods with the same name. Overloaded methods are differentiated based on the number and type of parameter passed as arguments to the methods.
+>- Mainly used to set up different syntaxes for a function. 
+
+```
+class Unit2Frq1 {
+    private String gradShow;
+    private String funVariable;
+
+    public Unit2Frq1(String gradShow) {
+        this.gradShow = gradShow;
+    }
+    public Unit2Frq1(String gradShow, String funVariable) {
+        this.gradShow = gradShow;
+        this.funVariable = funVariable;
+    }
+}
+```
+
+> Overriding a method, same signature of a method - when a method is overridden, the parent and child classes both contain the same method. The method is defined in the parent class, but a different definition is added to the child class.
+
+```
+abstract class _ePowers {
+    protected abstract void init();
+}
+
+class eFor extends _ePowers {
+    @Override
+    protected void init() {
+        super.setStartTime();
+        super.name = "For";
+        int limit = super.size;
+        double[] eForArray = new double[limit];
+        eForArray[0] = (double) 1.0;
+        for (int ii=1;ii<limit;ii++) {
+            eForArray[ii] = (double) Math.exp(1.0) * eForArray[ii-1];
+        }
+    }
+}
+```
+> Abstract Class, Abstract Method: An abstract class is a parent class which is extended into subclasses. Also, an abstract class isn’t used to create objects, but rather to create other classes. Abstract methods are methods which are defined in child classes, but used by the parent class.
+<br />
+
+> Object superclass methods: toString(), compare(), clone()
+
 
 
 
