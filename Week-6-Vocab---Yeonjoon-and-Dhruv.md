@@ -7,7 +7,8 @@
 >- password += (int) (Math.random() *10);
 <br />
 
-> **Wrapper Classes**, why to wrap int, double - wrapper classes allow us to treat native data types as objects through classes which empowers us to use associated functions and methods of manipulation that only work with objects rather than simple data types which numbered many in this OOP language.
+> **Wrapper Classes**, why to wrap int, double - class whose object wraps or contains primitive data types. When we create an object to a wrapper class, it contains a field and in this field, we can store primitive data types.
+>- ex: an integer is an object of the Integer type class
 
 >- itemsSold[ii] += Integer.parseInt(itemsSoldString.split(",")[ii]);
 <br />
