@@ -140,9 +140,6 @@ class Unit5Frq1 {
         return "Dear " + person + ", please attend my event at " + address + ". See you then, " + hostName + ".";
     }
 ```
-```
-Unit5Frq1.invite("Mr. Mortenson");
-```
 <br />
 
 > Keyword this
