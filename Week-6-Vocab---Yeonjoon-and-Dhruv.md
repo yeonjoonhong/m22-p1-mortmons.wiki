@@ -56,6 +56,7 @@
 >- if (wage == 0 || wage < lowest)
 
 <br />
+
 > For loop
 >- for (int i = lowerBound; i < upperBound; i += increment)
 
