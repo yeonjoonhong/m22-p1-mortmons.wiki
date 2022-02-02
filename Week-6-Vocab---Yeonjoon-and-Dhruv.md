@@ -110,8 +110,8 @@ public class Unit2Frq1 {
 ```
 > Accessor Methods - "get methods" or getters, a method that can be used by any class to access the private attributes/field of another class. These are known as getters (they get a value).
 ```
-public String getGradShow() {
-    return(gradShow);
+public String multiply(int x) {
+    return(x * 2);
 }
 ```
 
