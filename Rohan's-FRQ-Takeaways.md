@@ -211,7 +211,7 @@ public class frq5p2 {
 - Part 2 required me to practice of overloaded constructors and for loops again
 - First frq to start using the Math.random() method 
 
-# Unit 6
+# FRQ 6
 ## Part 1
 ```java
 public class WordList {
@@ -295,7 +295,7 @@ System.out.printf("Employee =%d , ItemsSold = %d, Wage = %.2f\n",i,itemsSold[i],
 - enhanced for loop is made alongside an enhanced for loop to iterate through indexes of array
 - Had to create an instance of the class and use a testor method on it to get the output we want 
 
-# Unit 7
+# FRQ 7
 ```java
 import java.util.ArrayList;
 
@@ -451,7 +451,7 @@ public boolean sameCrop(int col)
 - Somewhat represents how compound boolean expressions can be used to make tests 
 - All in all, especially in the experimental farm part, showing how can move through 2D array
 
-# Unit 9
+# FRQ 9
 ## Main 
 ```java
     else if(option == 11){
