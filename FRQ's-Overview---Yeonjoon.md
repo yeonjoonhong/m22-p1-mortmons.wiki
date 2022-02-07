@@ -26,60 +26,18 @@ Steps:
 | 7     |           |
 | 8     |           |
 | 9     |           |
+| 10    |           |
 
 Summary | Reflection
 >- 
+
+### FRQ Code
 
 [Commits(Unit 2 - 6)](https://github.com/yeonjoonhong/m22-p1-mortmons/commit/8b7d3a1abc6c567ee0cbc9c03ee7c31d2517a05e)
 
 [Commits(Unit 7 - 10)](https://github.com/yeonjoonhong/m22-p1-mortmons/commit/dae8c9d75a11acc66a411bbb17e6d119afcc7587)
 
-### FRQ Code
-Unit 2
-```
-code
-```
-
-Unit 3
-```
-code
-```
-
-Unit 4
-```
-code
-```
-
-Unit 5
-```
-code
-```
-
-Unit 6
-```
-code
-```
-
-Unit 7
-```
-code
-```
-
-Unit 8
-```
-code
-```
-
-Unit 9
-```
-code
-```
-
-Unit 10
-```
-code
-```
-
+### Review Ticket
 
 [Review Ticket - Yeonjoon](https://github.com/yeonjoonhong/m22-p1-mortmons/issues/27)
 
