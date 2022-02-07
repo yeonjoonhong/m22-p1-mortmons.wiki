@@ -1,3 +1,8 @@
+### [UNIT 8 REVIEW TICKET](https://github.com/yeonjoonhong/m22-p1-mortmons/issues/25)
+
+### [CB FRQS](https://replit.com/@iBraskyy/collegeboardallfrqsformort#frq5q1.java)
+
+
 ## FRQ 2
 
 FRQ 2 was testing relatively simple concepts for printing variables and methods. I thought if it as more of a first step for java this year. 
