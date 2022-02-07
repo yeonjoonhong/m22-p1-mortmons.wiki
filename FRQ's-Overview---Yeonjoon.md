@@ -76,6 +76,11 @@ code
 ```
 
 Unit 10
-```co
-de
 ```
+code
+```
+
+
+[Review Ticket - Yeonjoon](https://github.com/yeonjoonhong/m22-p1-mortmons/issues/27)
+
+[Review Ticket - Ashwin](https://github.com/ashwinbabu888/AP-CSA-T2/issues/55)
