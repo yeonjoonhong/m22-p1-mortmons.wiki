@@ -12,4 +12,7 @@ Model: I will use a database to store the workouts, and then the user can see th
 
 View: For the view, I am going to use HTML and CSS to make the page easier to follow. It will also make it more appeasing to the eye, and go along with the theme for our project.
 
+
 Control: The controller would connect the database with the frontend, so that the code works on the website
+
+[Completed Video](https://www.loom.com/share/71d25c7be4ec4c1b88b1d0cefe7adfad)
